@@ -1,0 +1,6 @@
+obj/
+out/
+bin
+
+.env
+.env.*
